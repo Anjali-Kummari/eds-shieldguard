@@ -9,7 +9,7 @@
  */
 const launch = document.createElement('script');
 
-launch.src = 'https://assets.adobedtm.com/eefeab07e775/c3ec482988b5/launch-839352677a54.min.js';
+launch.src = 'https://assets.adobedtm.com/cb4599259aa5/777ffa382724/launch-18feba93e3dd.min.js';
 
 launch.async = true;
 
